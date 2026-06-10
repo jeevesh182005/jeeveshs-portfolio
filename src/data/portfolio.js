@@ -120,6 +120,18 @@ export const projects = [
     tech: ['React', 'Tailwind', 'Vercel', 'Lead CTA'],
     result: 'Professional local-business presence with service-first navigation.',
   },
+
+   {
+    name: 'Elite Fitness Gym',
+    category: 'Health & Fitness',
+    image: '/assets/projects/elite-fitness-gym.png',
+    live: 'https://elite-fitness-club-model.vercel.app/',
+    description:
+      'A modern fitness gym website designed to attract members with a focus on community, training programs, and member engagement.',
+    tech: ['TypeScript', 'Tailwind', 'Vercel', 'Lead CTA'],
+    result: 'Professional local-business presence with service-first navigation.',
+  },
+  
 ];
 
 export const pricing = [
