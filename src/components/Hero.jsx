@@ -181,7 +181,7 @@ export default function Hero() {
                 <img
                   src={profilePhoto}
                   alt="Jeevesh presenting on stage with a professional microphone setup"
-                  className="h-[540px] w-full object-cover object-[50%_18%] sm:h-[650px] lg:h-[700px]"
+                  className="h-[380px] w-full object-cover object-top sm:h-[500px] lg:h-[700px]"
                 />
                 <div className="absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-slate-950/80 via-slate-950/16 to-transparent p-6 text-white">
                   <p className="font-mono-brand text-xs font-bold uppercase tracking-[0.22em] text-white/68">Founder / Designer / Developer</p>

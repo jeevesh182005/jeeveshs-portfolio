@@ -121,7 +121,7 @@ export const projects = [
     result: 'Professional local-business presence with service-first navigation.',
   },
 
-   {
+  {
     name: 'Elite Fitness Gym',
     category: 'Health & Fitness',
     image: '/assets/projects/elite-fitness-gym.png',
@@ -130,6 +130,16 @@ export const projects = [
       'A modern fitness gym website designed to attract members with a focus on community, training programs, and member engagement.',
     tech: ['TypeScript', 'Tailwind', 'Vercel', 'Lead CTA'],
     result: 'Professional local-business presence with service-first navigation.',
+  },
+  {
+    name: 'Vogueva Ecommerce',
+    category: 'Health & Fitness',
+    image: '/assets/projects/vogueva-ecom.png',
+    live: 'https://vogueva-ecommerce.vercel.app/',
+    description:
+      'A fully responsive fashion e-commerce website showcasing modern UI, product collections, category filtering, wishlist management, and a seamless shopping experience for online clothing stores.',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    result: 'Demonstrates a complete modern e-commerce experience with responsive design, premium UI, and conversion-focused shopping flows.',
   },
   
 ];
