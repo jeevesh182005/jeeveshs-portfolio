@@ -133,7 +133,7 @@ export const projects = [
   },
   {
     name: 'Vogueva Ecommerce',
-    category: 'Health & Fitness',
+    category: 'Fashion E-Commerce',
     image: '/assets/projects/vogueva-ecom.png',
     live: 'https://vogueva-ecommerce.vercel.app/',
     description:
